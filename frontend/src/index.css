@@ -1,0 +1,60 @@
+/* ── Design Tokens ──────────────────────────────────────────────────────────── */
+:root {
+  --purple-deep: #3B0F8C;
+  --purple-core: #6C2BD9;
+  --purple-bright: #8B5CF6;
+  --purple-light: #EDE9FE;
+  --orange-pop: #F97316;
+  --orange-light: #FFF7ED;
+  --teal-accent: #0FCFC5;
+  --text-dark: #0F0A1E;
+  --text-mid: #4B4568;
+  --text-soft: #7C72A0;
+  --white: #FFFFFF;
+  --off-white: #FAFAFA;
+  --border: #E5E0F5;
+
+  --font-display: "Syne", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 40px;
+
+  --shadow-card: 0 4px 24px rgba(108, 43, 217, 0.08);
+  --shadow-hover: 0 12px 40px rgba(108, 43, 217, 0.18);
+
+  --transition: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Reset ──────────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background: var(--white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: var(--font-body); border: none; background: none; }
+ul { list-style: none; }
+
+/* ── Utility ────────────────────────────────────────────────────────────────── */
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0 16px; }
+}
